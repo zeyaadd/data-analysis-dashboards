@@ -4,24 +4,54 @@ Four interactive Power BI dashboards built during the Digital Egypt Pioneers Ini
 
 Each dashboard was built from a raw dataset: cleaning and shaping in Power Query, a data model, DAX measures, and interactive visuals with slicers.
 
-## Dashboards
+---
 
-| # | Dashboard | Focus | Headline numbers |
-|---|-----------|-------|------------------|
-| 1 | Adidas Sales Analytics | Product, state and channel sales | $89.92M sales, $33.19M operating profit |
-| 2 | Bike Sales Dashboard | Revenue, profit and customer segments | $360K revenue, $164.55K profit, 46% margin |
-| 3 | Supermarket Sales | Retail sales by weekday and customer | $10.86K sales, 168 units, $986.83 tax |
-| 4 | Sales Dashboard (US States) | Sales, profit and population by state | $9.92M profit, 172M population |
+## Adidas Sales Analytics
 
-## What each dashboard covers
+![Adidas Sales Analytics](adidas-sales.jpg)
 
-**Adidas Sales Analytics**: Total sales, units sold, COGS and operating profit. Sales by product, sales by state on a map, sales by sales method, sales by month, and sales by gender.
+Sales performance for Adidas across products, US states and sales channels.
 
-**Bike Sales Dashboard**: Total profit, quantity, revenue and margin percentage. Profit by product description, quantity by age group, profit by country, and revenue over time. Slicers: gender, region.
+- KPIs: $89.92M total sales, 2.48M units sold, $56.73M COGS, $33.19M operating profit
+- Sales by product, with Men's Street Footwear leading
+- Sales by state on a map, and by sales method: in-store, online, outlet
+- Monthly sales trend, and the split between men's and women's products
 
-**Supermarket Sales**: Total sales, quantity and tax. Sales by weekday, sales by week number, and top customers by payment amount.
+## Bike Sales Dashboard
 
-**Sales Dashboard (US States)**: Profit by city, quantity by state, population by state, quantity by packaging, and profit by state. Slicers: state.
+![Bike Sales Dashboard](bike-sales.jpg)
+
+Revenue and profit for a bike retailer, broken down by product, customer age and country.
+
+- KPIs: $360K revenue, $164.55K profit, 187 units, 46% margin
+- Profit by product description and revenue over time
+- Quantity by age group: adults 35 to 64 make up 52.94%
+- Profit by country, with the United States leading
+- Slicers: gender and region
+
+## Supermarket Sales
+
+![Supermarket Sales](supermarket-sales.jpg)
+
+Retail sales for a supermarket chain by weekday, week and customer.
+
+- KPIs: $10.86K total sales, 168 units, $986.83 tax
+- Sales by weekday and by week number
+- Top customers by payment amount
+
+## Sales Dashboard (US States)
+
+![Sales Dashboard (US States)](sales-us-states.jpg)
+
+Sales and population analysis across US states.
+
+- KPIs: 172M population, $9.92M profit, 1M units
+- Profit by city and quantity by state
+- Population by state and profit by state
+- Quantity of sales by packaging
+- Slicer: state
+
+---
 
 ## Tools
 
