@@ -1,8 +1,8 @@
 # Power BI Dashboards
 
-Four interactive Power BI dashboards built during the Digital Egypt Pioneers Initiative (DEPI), Data Analysis track (Power BI), a 6-month program by the Ministry of Communications and Information Technology.
+Four interactive Power BI dashboards built during the Digital Egypt Pioneers Initiative (DEPI), a 6-month national training program run by the Ministry of Communications and Information Technology. The track was Data Analysis with Power BI.
 
-Each dashboard was built from a raw dataset: cleaning and shaping in Power Query, a data model, DAX measures, and interactive visuals with slicers.
+Each dashboard was built from a raw dataset: cleaning and shaping in Power Query, a data model, DAX measures, and interactive visuals with slicers. The screenshots below are the finished reports; the .pbix source files are not included.
 
 ---
 
